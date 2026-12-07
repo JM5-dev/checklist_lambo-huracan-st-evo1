@@ -1,1 +1,0 @@
-# checklist_lambo-huracan-st-evo1
